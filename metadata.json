@@ -1,0 +1,6 @@
+{
+  "name": "Minik Radyo",
+  "description": "Türkçe ve dünya canlı internet radyolarını anında dinleyebileceğiniz sade ve şık cep radyosu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
